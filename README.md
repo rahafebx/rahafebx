@@ -24,43 +24,47 @@ rebex@github:~$ cat about.md
 
 #ريبيكس
 Rahaf Ebraheem
-Full-Stack Web Developer
+
+Full-Stack Web Developer focused on building reliable, performant web applications, custom dashboards, and practical digital products.
 
 بلا ضجيج.
 أبني ويباً بسيطاً ... لكنّه يعمل بذكاء.
 
 rebex@github:~$ ls ~/skills
 
-frontend/         backend/          devops/
-├── react         ├── nodejs        ├── docker
-├── nextjs        ├── php           ├── linux
-├── typescript    ├── wordpress     ├── cachyos
-├── javascript    ├── supabase      └── git
-├── tailwind      └── mysql
-└── vite
+core-frontend/  styling/          backend/
+├── React       ├── Bootstrap     ├── Node.js
+├── Next.js     ├── Tailwind CSS  └── PHP
+├── TypeScript  └── CSS3
+└── JavaScript
+
+database/       platforms/        tools-infrastructure/
+├── PostgreSQL  ├── Supabase      ├── Docker
+└── MySQL       ├── WordPress     ├── Linux
+                └── Cloudflare    └── Git
 
 
 rebex@github:~$ ls ~/projects
 
-rebex-tele/       git-snaps/        typeEbx/
-├── Next.js       ├── React         ├── JavaScript
-├── Supabase      ├── Markdown      ├── HTML
-└── TypeScript    └── JSON          └── CSS
+rebexwise/        rebex-tele/       git-snaps/
+├── React         ├── Next.js       ├── React
+├── TypeScript    ├── Supabase      ├── Markdown
+└── Tailwind CSS  └── TypeScript    └── JSON
 
-bila-academy/     rebex-shop/       todoEbx/
-├── WordPress     ├── React 19      ├── JavaScript
-├── PHP           ├── Vite 8        ├── CSS
-└── MySQL         └── Tailwind v4   └── LocalStorage
+typeEbx/          bila-academy/     rebex-shop/
+├── JavaScript    ├── WordPress     ├── React 19
+├── HTML          ├── PHP           ├── Vite 8
+└── CSS           └── MySQL         └── Tailwind v4
 
-yeni-theme/       sari-theme/       kremsi-theme/
-├── WordPress     ├── WordPress     ├── WordPress
-├── PHP           ├── PHP           ├── PHP
-└── MySQL         └── MySQL         └── MySQL
+todoEbx/          yeni-theme/       sari-theme/
+├── JavaScript    ├── WordPress     ├── WordPress
+├── CSS           ├── PHP           ├── PHP
+└── LocalStorage  └── MySQL         └── MySQL
 
-rebex-telegram/
-├── PHP 
-├── Telegram Bot API
-└── MySQL  
+kremsi-theme/        rebex-telegram/
+├── WordPress        ├── PHP
+├── PHP              ├── Telegram Bot API
+└── MySQL            └── MySQL
 
 rebex@github:~$ cat experience.md
 
