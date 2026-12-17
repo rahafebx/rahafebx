@@ -23,8 +23,11 @@
 rebex@github:~$ cat about.md
 
 #ريبيكس
-Full-Stack بلا ضجيج.
+Rahaf Ebraheem
+Full-Stack Web Developer
 
+بلا ضجيج.
+أبني ويباً بسيطاً ... لكنّه يعمل بذكاء.
 
 rebex@github:~$ ls ~/skills
 
@@ -58,6 +61,18 @@ rebex-telegram/
 ├── PHP 
 ├── Telegram Bot API
 └── MySQL  
+
+rebex@github:~$ cat experience.md
+
+10 years of experience in:
+
+npm run test && npm run dev && npm run build && npm run deploy
+git pull && git push && git commit -m "doc: update"
+
+rebex@github:~$ ls ~/education
+
+Hama-University/                        Syrian-Virtual-University/         
+└── Diploma in Software Engineering     └── Bachelor in Information Technology       
 
 rebex@github:~$ cat philosophy.md
 
