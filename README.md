@@ -25,7 +25,9 @@ rebex@github:~$ cat about.md
 #ريبيكس
 Rahaf Ebraheem
 
-Full-Stack Web Developer focused on building reliable, performant web applications, custom dashboards, and practical digital products.
+Full-Stack Web Developer focused on building 
+reliable, performant web applications, custom dashboards, 
+and practical digital products.
 
 بلا ضجيج.
 أبني ويباً بسيطاً ... لكنّه يعمل بذكاء.
